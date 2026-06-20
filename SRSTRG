@@ -1,0 +1,2 @@
+// 4
+const bug = features => features + 1;
